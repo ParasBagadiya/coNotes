@@ -166,6 +166,8 @@ class _NoteEditorScreenState extends State<NoteEditorScreen> {
     }
   }
 
+  //update
+
   void _saveNote() {
     final title = _titleController.text.trim();
     final content = _contentController.text.trim();

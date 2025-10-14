@@ -19,6 +19,7 @@ class MyApp extends StatelessWidget {
         title: 'coNotes',
         theme: ThemeData(primarySwatch: Colors.blue),
         home: const HomeScreen(),
+        //update
       ),
     );
   }

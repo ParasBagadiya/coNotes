@@ -174,4 +174,6 @@ class NoteProvider with ChangeNotifier {
   int get searchResultCount => _filteredNotes.length;
   // Get notes count (for your home screen)
   int get notesCount => _notes.length;
+
+  //updated
 }
