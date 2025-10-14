@@ -2,7 +2,6 @@ import 'package:conotes/core/constants.dart';
 import 'package:conotes/widgets/note_icon_button.dart';
 import 'package:conotes/widgets/note_icon_button_outlined.dart';
 import 'package:flutter/material.dart';
-import 'package:flutter_quill/flutter_quill.dart';
 
 import 'package:font_awesome_flutter/font_awesome_flutter.dart';
 
@@ -14,21 +13,6 @@ class NewOrEditNotePage extends StatefulWidget {
 }
 
 class _NewOrEditNotePageState extends State<NewOrEditNotePage> {
-  late final QuillController quillController;
-
-  @override
-  void initState() {
-    super.initState();
-
-    quillController = QuillController.basic();
-  }
-
-  @override
-  void dispose() {
-    quillController.dispose();
-    super.dispose();
-  }
-
   @override
   Widget build(BuildContext context) {
     return Scaffold(
